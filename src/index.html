@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culebrita - Juego de la Serpiente</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="header-top">
+                <h1>Culebrita</h1>
+                <button id="soundToggle" class="sound-toggle">🔊</button>
+            </div>
+            <div class="score-container">Puntos: <span id="score">0</span></div>
+        </div>
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div id="pauseOverlay" class="pause-overlay hidden">
+                <div class="pause-text">PAUSA</div>
+                <div class="pause-subtext">Presiona ESPACIO para continuar</div>
+            </div>
+        </div>
+        <div class="game-controls">
+            <button id="startButton">Iniciar Juego</button>
+            <div class="instructions" id="instructions">
+                <p>Usa las flechas del teclado para controlar la serpiente</p>
+                <p>Recoge la comida para crecer y ganar puntos</p>
+                <p>Presiona ESPACIO para pausar el juego</p>
+            </div>
+        </div>
+    </div>
+    <!-- Audio elements -->
+    <audio id="eatSound" preload="auto">
+        <source src="audio/eat.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="gameOverSound" preload="auto">
+        <source src="audio/gameover.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="backgroundMusic" preload="auto" loop>
+        <source src="audio/background.mp3" type="audio/mpeg">
+    </audio>
+    <script src="game.js"></script>
+</body>
+
+</html>
